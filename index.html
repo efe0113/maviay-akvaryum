@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Maviay Petshop Akvaryum, Gebze</title><meta name="description" content="Gebze'de akvaryum ve petshop. Listeni hazırla, dükkâna uğra ya da getirt.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%231f63b5'/%3E%3Ccircle cx='11' cy='12' r='4' fill='%23174d90'/%3E%3Ccircle cx='21' cy='20' r='5' fill='%23174d90'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="stil.css"></head><body>
+<main>
+<section id="hero"><h1 class="gizli">Maviay Petshop Akvaryum</h1><canvas id="tank" role="img" aria-label="İçinde balıklar yüzen bir akvaryum. Bir kedi patilerini suya sarkıtmış bakıyor. Balıklar imlecini takip eder, tıklayınca yem düşer."></canvas>
+<nav aria-label="Sayfa"><a href="#dostlar">Liste yap</a><a href="#olcu">Akvaryum ölç</a><a href="#dukkan">Dükkân</a></nav>
+<div id="alt"><p>Parmağını suya sok, balıklar gelsin. Dokununca yem düşer.</p><button id="yem" type="button">Bir tutam yem at</button><a href="tel:+905302390336">0530 239 03 36</a></div></section>
+<section id="dostlar"><div id="ay" aria-hidden="true"></div><div id="ust"><h2>Evde kim bekliyor?</h2><p>Birine dokun, eksikleri işaretle. Listeyi bize oku, hazırlayalım.</p></div>
+<div id="sira"></div><div id="liste"><fieldset><legend></legend><div id="secenek"></div></fieldset><div id="not"><h3>Listen</h3><p id="yazi" aria-live="polite">Daha boş.</p><p><button id="kopya" type="button" disabled>Listeyi kopyala</button> <a href="tel:+905302390336">Ara, hazırlat</a></p></div></div></section>
+<section id="olcu"><div><h2>Kaç litre eder?</h2><p>Koyacağın yeri ölç. Suyun ağırlığını da yazıyoruz, sehpa taşısın.</p>
+<label for="en">En <output id="eno"></output></label><input id="en" type="range" min="30" max="150" step="5" value="80">
+<label for="boy">Derinlik <output id="boyo"></output></label><input id="boy" type="range" min="20" max="60" step="5" value="35">
+<label for="yuk">Yükseklik <output id="yuko"></output></label><input id="yuk" type="range" min="20" max="70" step="5" value="45"></div>
+<div id="kab"><canvas id="cam" role="img" aria-label="Ölçülerine göre çizilen akvaryum"></canvas><p id="sonuc" aria-live="polite"></p></div></section>
+<section id="dukkan"><h2>Şehit Numan Dede Caddesi, numara 60</h2><div><p id="acik" role="status"></p><table><caption>Çalışma saatleri</caption><tbody><tr><th scope="row">Pazartesiden cumartesiye</th><td>09.00–20.00</td></tr><tr><th scope="row">Pazar</th><td>13.00–20.00</td></tr></tbody></table><address>Osman Yılmaz Mahallesi, Şht. Numan Dede Cd. No: 60<br>41400 Gebze, Kocaeli</address><ul><li>Dükkândan alabilirsin</li><li>Hazırlatıp uğrayabilirsin</li><li>Adresine getirtebilirsin</li></ul>
+<p id="dugme"><a href="tel:+905302390336">Dükkânı ara</a><a href="https://www.google.com/maps/search/?api=1&query=Maviay+Petshop+Akvaryum+Gebze" target="_blank" rel="noopener">Yol tarifi al</a></p></div>
+<small>Örnek tasarımdır, işletmenin resmî sitesi değildir. Hayvan ve balık fotoğrafları temsilîdir. Ürünlerin stokta olup olmadığını dükkân söyler.</small></section>
+</main><script src="site.js"></script></body></html>
